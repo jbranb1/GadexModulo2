@@ -1,0 +1,1455 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Comparación Intercultural | España, Arabia Saudita y Japón</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+	<style>
+		:root {
+			--bg-1: #eef1f5;
+			--bg-2: #dfe7f1;
+			--ink: #24364a;
+			--ink-soft: #5d6f83;
+			--accent: #1a3a5c;
+			--accent-2: #2e86de;
+			--card: #ffffff;
+			--line: #d8e0ea;
+			--ok: #27ae60;
+			--warn: #e67e22;
+			--danger: #c0392b;
+			--hero-glow: rgba(46, 134, 222, 0.18);
+			--hero-glow-2: rgba(26, 58, 92, 0.18);
+			--shadow: 0 12px 32px rgba(26, 58, 92, 0.10);
+		}
+
+		body {
+			font-family: "Work Sans", sans-serif;
+			color: var(--ink);
+			background:
+				radial-gradient(circle at 0% 0%, var(--hero-glow), transparent 35%),
+				radial-gradient(circle at 100% 20%, var(--hero-glow-2), transparent 40%),
+				linear-gradient(145deg, var(--bg-1), var(--bg-2));
+			min-height: 100vh;
+		}
+
+		h1, h2, h3, h4, .brand-title {
+			font-family: "Merriweather", serif;
+			letter-spacing: 0.2px;
+		}
+
+		.hero {
+			border: 1px solid var(--line);
+			border-radius: 24px;
+			background: linear-gradient(135deg, rgba(26, 58, 92, 0.98), rgba(44, 82, 130, 0.94));
+			box-shadow: 0 18px 40px rgba(26, 58, 92, 0.18);
+			overflow: hidden;
+		}
+
+		.hero-band {
+			height: 10px;
+			background: linear-gradient(90deg,
+				#aa151b 0%, #aa151b 10%,
+				#f1bf00 10%, #f1bf00 23%,
+				#aa151b 23%, #aa151b 33.33%,
+				#006c35 33.33%, #006c35 66.66%,
+				#bc002d 66.66%, #bc002d 100%
+			);
+		}
+
+		.hero h1,
+		.hero p,
+		.hero .soft-text {
+			color: #f5f9ff;
+		}
+
+		.option-card,
+		.data-card,
+		.result-card,
+		.cover-card {
+			border: 1px solid var(--line);
+			background: var(--card);
+			border-radius: 18px;
+			box-shadow: var(--shadow);
+		}
+
+		.cover-card {
+			background: linear-gradient(135deg, #ffffff, #f7faff);
+		}
+
+		.cover-meta dt {
+			font-weight: 700;
+			color: var(--accent);
+		}
+
+		.cover-meta dd {
+			margin-bottom: 0.7rem;
+			color: var(--ink-soft);
+		}
+
+		.signature-card {
+			border: 1px dashed #9eb4c9;
+			border-radius: 12px;
+			background: #f7faff;
+			padding: 1rem;
+		}
+
+		.author-photo-wrap {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			gap: 0.75rem;
+		}
+
+		.author-photo {
+			width: 130px;
+			height: 130px;
+			object-fit: cover;
+			object-position: center top;
+			border-radius: 50%;
+			border: 3px solid var(--line);
+			box-shadow: 0 6px 20px rgba(26,58,92,0.14);
+		}
+
+		.author-name-badge {
+			text-align: center;
+		}
+
+		.author-name-badge strong {
+			display: block;
+			font-size: 0.95rem;
+			color: var(--accent);
+			line-height: 1.35;
+		}
+
+		.author-name-badge span {
+			font-size: 0.8rem;
+			color: var(--ink-soft);
+		}
+
+		.signature-line {
+			height: 1px;
+			background: #7b93ab;
+			margin: 1.2rem 0 0.5rem;
+		}
+
+		.option-card {
+			transition: transform 0.25s ease, box-shadow 0.25s ease;
+		}
+
+		.option-card:hover {
+			transform: translateY(-3px);
+			box-shadow: 0 18px 32px rgba(26, 58, 92, 0.16);
+		}
+
+		.btn-brand {
+			background-color: var(--accent);
+			border-color: var(--accent);
+			color: #fff;
+			font-weight: 600;
+		}
+
+		.btn-brand:hover,
+		.btn-brand:focus {
+			background-color: #2c5282;
+			border-color: #2c5282;
+			color: #fff;
+		}
+
+		.btn-outline-brand {
+			border-color: var(--accent);
+			color: var(--accent);
+			font-weight: 600;
+		}
+
+		.btn-outline-brand:hover,
+		.btn-outline-brand:focus {
+			background-color: var(--accent);
+			color: #fff;
+		}
+
+		.section-title {
+			font-size: 1.2rem;
+			color: var(--accent);
+			margin-bottom: 0.8rem;
+			border-left: 5px solid var(--accent-2);
+			padding-left: 0.7rem;
+		}
+
+		.soft-text {
+			color: var(--ink-soft);
+		}
+
+		.metric-pill {
+			display: inline-block;
+			padding: 0.35rem 0.7rem;
+			border-radius: 999px;
+			border: 1px solid var(--line);
+			background: #f7fbff;
+			font-size: 0.82rem;
+			margin-right: 0.3rem;
+			margin-bottom: 0.35rem;
+		}
+
+		.map-grid {
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+			gap: 12px;
+		}
+
+		.map-box {
+			border: 1px dashed #b5c7da;
+			border-radius: 12px;
+			padding: 0.75rem;
+			background: #f7fbff;
+		}
+
+		.visual-card {
+			border: 1px solid #d9e3ec;
+			border-radius: 14px;
+			background: #fff;
+			overflow: hidden;
+		}
+
+		.visual-row {
+			display: flex;
+			gap: 12px;
+			overflow-x: auto;
+			padding-bottom: 4px;
+			scroll-snap-type: x mandatory;
+		}
+
+		.visual-col {
+			flex: 1 0 calc(33.333% - 8px);
+			min-width: 320px;
+			scroll-snap-align: start;
+		}
+
+		.visual-card img {
+			width: 100%;
+			height: 220px;
+			object-fit: contain;
+			background: #fff;
+			padding: 1rem;
+		}
+
+		.visual-caption {
+			padding: 0.7rem 0.85rem;
+			border-top: 1px solid #e5edf5;
+			background: #f8fbff;
+		}
+
+		.img-fallback {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			height: 220px;
+			background: #edf4fb;
+			color: #5a7289;
+			font-weight: 600;
+			text-align: center;
+			padding: 0.8rem;
+		}
+
+		.icon-grid {
+			display: grid;
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 10px;
+		}
+
+		.icon-stat {
+			border: 1px solid #d7e1eb;
+			border-radius: 12px;
+			background: #fff;
+			padding: 0.75rem;
+		}
+
+		.icon-stat-btn {
+			width: 100%;
+			text-align: left;
+			cursor: pointer;
+			transition: transform 0.2s ease, box-shadow 0.2s ease;
+		}
+
+		.icon-stat-btn:hover {
+			transform: translateY(-2px);
+			box-shadow: 0 10px 20px rgba(26, 58, 92, 0.10);
+		}
+
+		.click-hint {
+			display: inline-flex;
+			align-items: center;
+			gap: 6px;
+			margin-top: 0.5rem;
+			padding: 0.22rem 0.55rem;
+			border: 1px solid #cfe0f2;
+			background: #eef5fc;
+			color: var(--accent-2);
+			border-radius: 999px;
+			font-size: 0.76rem;
+			font-weight: 700;
+			letter-spacing: 0.15px;
+		}
+
+		.modal-media {
+			width: 100%;
+			border-radius: 12px;
+			border: 1px solid #d7e1eb;
+			background: #fff;
+			padding: 0.5rem;
+		}
+
+		.icon-stat h5 {
+			font-size: 0.85rem;
+			text-transform: uppercase;
+			letter-spacing: 0.4px;
+			color: #6b8096;
+			margin-bottom: 0.2rem;
+		}
+
+		.icon-stat p {
+			margin: 0;
+			font-weight: 600;
+			font-size: 0.95rem;
+			color: var(--ink);
+		}
+
+		.theme-card {
+			border: 1px solid #d7e1eb;
+			border-radius: 12px;
+			background: linear-gradient(180deg, #ffffff, #f9fbfe);
+			padding: 0.9rem;
+		}
+
+		.theme-card i {
+			font-size: 1.15rem;
+			margin-right: 0.45rem;
+			color: var(--accent);
+		}
+
+		.theme-card h6 {
+			margin-bottom: 0.35rem;
+			color: var(--accent);
+		}
+
+		.theme-card p {
+			margin: 0;
+			font-size: 0.92rem;
+			color: var(--ink-soft);
+		}
+
+		.country-chip {
+			display: inline-flex;
+			align-items: center;
+			gap: 8px;
+			border: 1px solid var(--line);
+			border-radius: 999px;
+			padding: 0.25rem 0.75rem;
+			background: rgba(255, 255, 255, 0.12);
+			color: #ffffff;
+			font-weight: 600;
+			font-size: 0.86rem;
+			backdrop-filter: blur(8px);
+		}
+
+		.country-dot {
+			width: 10px;
+			height: 10px;
+			border-radius: 50%;
+			display: inline-block;
+		}
+
+		.dot-es { background: #2e86de; }
+		.dot-sa { background: #27ae60; }
+		.dot-jp { background: #8ec5ff; }
+
+		.country-flag-card {
+			display: inline-flex;
+			align-items: center;
+			gap: 10px;
+			background: rgba(255, 255, 255, 0.12);
+			border: 1px solid rgba(255, 255, 255, 0.25);
+			border-radius: 999px;
+			padding: 0.4rem 1rem 0.4rem 0.5rem;
+			backdrop-filter: blur(8px);
+			transition: background 0.2s ease, transform 0.2s ease;
+		}
+
+		.country-flag-card:hover {
+			background: rgba(255, 255, 255, 0.22);
+			transform: translateY(-2px);
+		}
+
+		.country-flag-img {
+			width: 36px;
+			height: 24px;
+			object-fit: cover;
+			border-radius: 4px;
+			border: 1px solid rgba(255,255,255,0.3);
+			flex-shrink: 0;
+		}
+
+		.country-flag-name {
+			color: #ffffff;
+			font-weight: 700;
+			font-size: 0.95rem;
+			letter-spacing: 0.3px;
+			font-family: "Merriweather", serif;
+		}
+
+		.table thead th {
+			background: #edf4fb;
+			color: var(--accent);
+			border-bottom: 1px solid var(--line);
+			white-space: nowrap;
+		}
+
+		.table td,
+		.table th {
+			border-color: #e3ebf3;
+			vertical-align: top;
+		}
+
+		.callout {
+			border-radius: 14px;
+			border: 1px solid var(--line);
+			padding: 0.9rem 1rem;
+			background: linear-gradient(180deg, #ffffff, #f9fbfe);
+		}
+
+		.callout.ok {
+			border-left: 6px solid var(--ok);
+		}
+
+		.callout.warn {
+			border-left: 6px solid var(--warn);
+		}
+
+		.footer-note {
+			font-size: 0.88rem;
+			color: var(--ink-soft);
+		}
+
+		.bibliography-list {
+			padding-left: 1.25rem;
+			margin-bottom: 0;
+		}
+
+		.bibliography-list li {
+			margin-bottom: 0.65rem;
+			line-height: 1.42;
+		}
+
+		.hidden-view {
+			display: none;
+		}
+
+		/* === Modal de carga === */
+		#loadingModal .modal-content {
+			border: 1px solid var(--line);
+			border-radius: 18px;
+			box-shadow: 0 20px 48px rgba(26,58,92,0.18);
+			background: linear-gradient(135deg, #ffffff, #f7faff);
+		}
+
+		.loading-spinner {
+			width: 56px;
+			height: 56px;
+			border: 4px solid var(--line);
+			border-top-color: var(--accent-2);
+			border-radius: 50%;
+			animation: spin 0.9s linear infinite;
+			margin: 0 auto 1.25rem;
+		}
+
+		@keyframes spin {
+			to { transform: rotate(360deg); }
+		}
+
+		.loading-progress {
+			height: 6px;
+			border-radius: 99px;
+			background: var(--line);
+			overflow: hidden;
+			margin-top: 1.25rem;
+		}
+
+		.loading-progress-bar {
+			height: 100%;
+			width: 0%;
+			border-radius: 99px;
+			background: linear-gradient(90deg, var(--accent-2), var(--accent));
+			transition: width linear;
+		}
+
+		.loading-steps {
+			list-style: none;
+			padding: 0;
+			margin: 1rem 0 0;
+			text-align: left;
+		}
+
+		.loading-steps li {
+			font-size: 0.82rem;
+			color: var(--ink-soft);
+			padding: 0.2rem 0;
+			opacity: 0;
+			transform: translateX(-6px);
+			transition: opacity 0.3s ease, transform 0.3s ease;
+		}
+
+		.loading-steps li.step-visible {
+			opacity: 1;
+			transform: translateX(0);
+		}
+
+		.loading-steps li::before {
+			content: "▸ ";
+			color: var(--accent-2);
+			font-size: 0.75rem;
+		}
+
+		.fade-in {
+			animation: fadeInUp 0.45s ease both;
+		}
+
+		@keyframes fadeInUp {
+			from {
+				opacity: 0;
+				transform: translateY(12px);
+			}
+			to {
+				opacity: 1;
+				transform: translateY(0);
+			}
+		}
+
+		@media (max-width: 767px) {
+			.hero {
+				border-radius: 16px;
+			}
+
+			.map-grid {
+				grid-template-columns: 1fr;
+			}
+
+			.icon-grid {
+				grid-template-columns: 1fr;
+			}
+		}
+
+		@media print {
+			body {
+				background: #fff;
+			}
+
+			.hero,
+			.option-card,
+			.data-card,
+			.result-card,
+			.cover-card {
+				box-shadow: none;
+			}
+
+			button {
+				display: none !important;
+			}
+
+			#individualView,
+			#comparisonView {
+				display: none !important;
+			}
+
+			#homeView {
+				display: block !important;
+			}
+		}
+	</style>
+</head>
+<body>
+	<div class="container py-4 py-md-5">
+		<header class="hero mb-4 mb-md-5">
+			<div class="hero-band"></div>
+			<div class="p-4 p-md-5">
+				<div class="d-flex flex-wrap gap-3 mb-4 align-items-center">
+					<div class="country-flag-card">
+						<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Spain.svg" alt="Bandera de España" class="country-flag-img">
+						<span class="country-flag-name">España</span>
+					</div>
+					<div class="country-flag-card">
+						<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Saudi_Arabia.svg" alt="Bandera de Arabia Saudita" class="country-flag-img">
+						<span class="country-flag-name">Arabia Saudita</span>
+					</div>
+					<div class="country-flag-card">
+						<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Japan.svg" alt="Bandera de Japón" class="country-flag-img">
+						<span class="country-flag-name">Japón</span>
+					</div>
+				</div>
+				<h1 class="display-6 fw-bold mb-3">Comparación intercultural para protocolo internacional</h1>
+				<p class="lead soft-text mb-2">Sitio académico basado en la investigación sobre ceremonial, precedencia, etiqueta y cultura social de España, Arabia Saudita y Japón.</p>
+				<p class="soft-text mb-0">Diseñado para visualizar similitudes y diferencias con enfoque aplicado a administración pública y relaciones internacionales.</p>
+			</div>
+		</header>
+
+		<main>
+			<section id="homeView" class="fade-in">
+				<div class="cover-card p-4 p-md-5 mb-4">
+					<div class="mb-4">
+						<h2 class="h3 mb-2">Portada</h2>
+						<p class="soft-text mb-0">Ejercicio 1. Comparación intercultural</p>
+					</div>
+
+					<div class="row g-4 align-items-start">
+						<!-- Foto y datos del autor -->
+						<div class="col-lg-3 col-md-4 d-flex justify-content-center">
+							<div class="author-photo-wrap">
+								<img
+									src="https://jbranb1.github.io/cv/foto-perfil.jpg"
+									alt="Foto de Jorge Daniel Bran Bonilla"
+									class="author-photo"
+									onerror="this.style.display='none'">
+								<div class="author-name-badge">
+									<strong>Jorge Daniel Bran Bonilla</strong>
+									<span>Guatemala</span>
+								</div>
+							</div>
+						</div>
+						<!-- Metadatos académicos -->
+						<div class="col-lg-9 col-md-8">
+							<div class="row g-4">
+								<div class="col-sm-6">
+									<dl class="cover-meta mb-0">
+										<dt>Autor</dt>
+										<dd>Jorge Daniel Bran Bonilla</dd>
+										<dt>País de origen</dt>
+										<dd>Guatemala</dd>
+										<dt>Correo académico</dt>
+										<dd>jorgebran2002@hotmail.com</dd>
+										<dt>Programa</dt>
+										<dd>Maestría en Técnicas Modernas de Dirección en la Administración Pública</dd>
+									</dl>
+								</div>
+								<div class="col-sm-6">
+									<dl class="cover-meta mb-0">
+										<dt>Módulo</dt>
+										<dd>Módulo 2 - Protocolo Internacional</dd>
+										<dt>Asignación</dt>
+										<dd>Ejercicio 1. Comparación intercultural</dd>
+										<dt>Tema</dt>
+										<dd>Comparación intercultural entre España, Arabia Saudita y Japón</dd>
+									</dl>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="mt-4 pt-3 border-top d-flex flex-wrap align-items-center justify-content-between gap-3">
+						<div>
+							<p class="mb-1 fw-semibold" style="color:var(--accent);font-size:0.92rem;">Documento académico completo</p>
+							<p class="mb-0 soft-text" style="font-size:0.82rem;">Comparación intercultural entre España, Arabia Saudita y Japón · 13 páginas · PDF</p>
+						</div>
+						<a href="comparativa-intercultural.pdf" download="Comparativa Intercultural Jorge Daniel Bran Bonilla.pdf" class="btn btn-brand d-inline-flex align-items-center gap-2">
+							<i class="bi bi-file-earmark-pdf"></i>
+							Descargar PDF
+						</a>
+					</div>
+				</div>
+
+				<div class="row g-4">
+					<div class="col-lg-6">
+						<article class="option-card p-4 h-100">
+							<h2 class="h4 mb-3">Explorar un país</h2>
+							<p class="soft-text">Consulta en profundidad la información de un país: forma de Estado, símbolos, ceremonial, idioma, costumbres, etiqueta y peculiaridades.</p>
+							<ul class="soft-text mb-4">
+								<li>Ficha completa por país</li>
+								<li>Mapa y contexto general</li>
+								<li>Claves para evitar errores interculturales</li>
+							</ul>
+							<button id="goIndividual" class="btn btn-brand">Ir a vista individual</button>
+						</article>
+					</div>
+					<div class="col-lg-6">
+						<article class="option-card p-4 h-100">
+							<h2 class="h4 mb-3">Comparar dos países</h2>
+							<p class="soft-text">Selecciona dos países para ver la comparación estructurada por criterios académicos del ejercicio: similitudes, diferencias y riesgos de interpretación.</p>
+							<ul class="soft-text mb-4">
+								<li>Matriz comparativa en paralelo</li>
+								<li>Similitudes y diferencias clave</li>
+								<li>Enfoque práctico para protocolo</li>
+							</ul>
+							<button id="goCompare" class="btn btn-outline-brand">Ir a vista comparativa</button>
+						</article>
+					</div>
+				</div>
+
+				<div class="result-card p-4 mt-4">
+					<h3 class="h5 mb-3">Bibliografía y fuentes confiables</h3>
+					<p class="soft-text mb-3">Fuentes institucionales y oficiales usadas en la investigación, presentadas en formato de referencia breve.</p>
+					<div class="row g-4">
+						<div class="col-lg-6">
+							<h4 class="h6">Fuentes oficiales internacionales</h4>
+							<ol class="bibliography-list">
+								<li>La Moncloa. Institutions of Spain / The Crown; State Organisation; Part II. The Crown.</li>
+								<li>Ministerio de Asuntos Exteriores de España. National Flag of Spain / State symbols.</li>
+								<li>GOV.SA - National Platform. Government work mechanism; Know about Kingdom.</li>
+								<li>Shura Council of Saudi Arabia. The Basic Law of Government.</li>
+								<li>Saudi Flag. Kingdom of Saudi Arabia Flag.</li>
+								<li>Imperial Household Agency (Japan). Ceremony of the Presentation of Credentials.</li>
+								<li>Cabinet Office of Japan. National Flag and National Anthem.</li>
+								<li>House of Representatives of Japan. The Constitution of Japan.</li>
+								<li>Prime Minister's Office of Japan. Prime Minister in Action (2026).</li>
+							</ol>
+						</div>
+						<div class="col-lg-6">
+							<h4 class="h6">Fuentes culturales y material del módulo</h4>
+							<ol class="bibliography-list">
+								<li>Spain.info. Costumbres sociales, horarios, fiestas y recomendaciones de interacción.</li>
+								<li>Visit Saudi. Cultura, hospitalidad y prácticas sociales del Ramadán.</li>
+								<li>JNTO. Custom & manners, etiquette, festivals and events in Japan.</li>
+								<li>Saudipedia. Perfiles institucionales del Rey Salman y Mohammed bin Salman.</li>
+								<li>Material del módulo (2026): Multiculturalidad; Protocolo internacional; Lenguaje, identidad e interculturalidad.</li>
+								<li>Material del módulo (2026): Guía práctica para el cuerpo diplomático acreditado en España; Diplomacia y eventos: caso ONU.</li>
+							</ol>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="individualView" class="hidden-view fade-in">
+				<div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-3">
+					<div>
+						<h2 class="mb-1">Vista individual por país</h2>
+						<p class="soft-text mb-0">Selecciona un país para ver su ficha completa.</p>
+					</div>
+					<div class="d-flex gap-2">
+						<button class="btn btn-sm btn-outline-secondary" data-action="home">Inicio</button>
+						<button class="btn btn-sm btn-outline-brand" data-action="compare">Comparar dos países</button>
+					</div>
+				</div>
+
+				<div class="data-card p-3 p-md-4 mb-4">
+					<div class="row g-3 align-items-end">
+						<div class="col-md-8">
+							<label for="countrySelect" class="form-label fw-semibold">País</label>
+							<select id="countrySelect" class="form-select">
+								<option value="espana">España</option>
+								<option value="arabia">Arabia Saudita</option>
+								<option value="japon">Japón</option>
+							</select>
+						</div>
+						<div class="col-md-4 d-grid">
+							<button id="renderCountry" class="btn btn-brand">Mostrar información</button>
+						</div>
+					</div>
+				</div>
+
+				<div id="countryOutput" class="row g-4"></div>
+			</section>
+
+			<section id="comparisonView" class="hidden-view fade-in">
+				<div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-3">
+					<div>
+						<h2 class="mb-1">Comparativa entre dos países</h2>
+						<p class="soft-text mb-0">Analiza similitudes y diferencias en una matriz de doble entrada.</p>
+					</div>
+					<div class="d-flex gap-2">
+						<button class="btn btn-sm btn-outline-secondary" data-action="home">Inicio</button>
+						<button class="btn btn-sm btn-outline-brand" data-action="individual">Ver país individual</button>
+					</div>
+				</div>
+
+				<div class="data-card p-3 p-md-4 mb-4">
+					<div class="row g-3 align-items-end">
+						<div class="col-md-5">
+							<label for="compareA" class="form-label fw-semibold">País A</label>
+							<select id="compareA" class="form-select">
+								<option value="espana">España</option>
+								<option value="arabia">Arabia Saudita</option>
+								<option value="japon">Japón</option>
+							</select>
+						</div>
+						<div class="col-md-5">
+							<label for="compareB" class="form-label fw-semibold">País B</label>
+							<select id="compareB" class="form-select">
+								<option value="arabia">Arabia Saudita</option>
+								<option value="espana">España</option>
+								<option value="japon">Japón</option>
+							</select>
+						</div>
+						<div class="col-md-2 d-grid">
+							<button id="renderComparison" class="btn btn-brand">Comparar</button>
+						</div>
+					</div>
+				</div>
+
+				<div id="comparisonOutput"></div>
+			</section>
+		</main>
+
+		<footer class="mt-5 pt-2">
+			<p class="footer-note mb-1">Trabajo académico: Comparación intercultural entre España, Arabia Saudita y Japón.</p>
+			<p class="footer-note mb-0">Enfoque: ceremonial, precedencia, etiqueta y diferencias socioculturales para la interacción internacional.</p>
+		</footer>
+	</div>
+
+	<!-- Modal de carga -->
+	<div class="modal fade" id="loadingModal" tabindex="-1" aria-labelledby="loadingModalLabel" aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false">
+		<div class="modal-dialog modal-dialog-centered" style="max-width:380px">
+			<div class="modal-content p-4 text-center">
+				<div class="loading-spinner" id="loadingSpinner"></div>
+				<h5 class="mb-1" id="loadingModalLabel" style="font-family:'Merriweather',serif;font-size:1rem;">Procesando análisis</h5>
+				<p class="soft-text mb-0" id="loadingSubtitle" style="font-size:0.84rem;">Recopilando información cultural…</p>
+				<div class="loading-progress mt-3">
+					<div class="loading-progress-bar" id="loadingBar"></div>
+				</div>
+				<ul class="loading-steps" id="loadingSteps"></ul>
+			</div>
+		</div>
+	</div>
+
+	<div class="modal fade" id="mediaModal" tabindex="-1" aria-labelledby="mediaModalLabel" aria-hidden="true">
+		<div class="modal-dialog modal-lg modal-dialog-centered">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h5 class="modal-title" id="mediaModalLabel">Detalle</h5>
+					<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+				</div>
+				<div class="modal-body" id="mediaModalBody"></div>
+			</div>
+		</div>
+	</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+	<script>
+		function toParagraphs(text) {
+			return String(text)
+				.split("\n\n")
+				.map(p => p.trim())
+				.filter(Boolean)
+				.map(p => `<p>${p}</p>`)
+				.join("");
+		}
+
+		const countries = {
+			espana: {
+				nombre: "España",
+				capital: "Madrid",
+				region: "Europa occidental",
+				colorClass: "dot-es",
+				visual: {
+					bandera: "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Spain.svg",
+					escudo: "https://commons.wikimedia.org/wiki/Special:FilePath/Escudo_de_Espa%C3%B1a_%28mazonado%29.svg",
+					mapa: "https://commons.wikimedia.org/wiki/Special:FilePath/Spain_%28orthographic_projection%29.svg",
+					himno: "Marcha Real",
+					himnoAudio: "https://nationalanthems.info/es.mp3",
+					capitalImagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Madrid_-_Sky_Bar_360%C2%BA_%28Hotel_Riu_Plaza_Espa%C3%B1a%29%2C_vistas_19.jpg/330px-Madrid_-_Sky_Bar_360%C2%BA_%28Hotel_Riu_Plaza_Espa%C3%B1a%29%2C_vistas_19.jpg",
+					jefaturaImagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped_3%29.jpg/330px-Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped_3%29.jpg",
+					jefatura: "Rey Felipe VI",
+					sistema: "Monarquía parlamentaria",
+					capitalVisual: "Madrid"
+				},
+				themes: [
+					{ icon: "bi-building", title: "Ceremonial institucional", text: "Precedencia reglada entre Corona, Gobierno y cuerpo diplomático." },
+					{ icon: "bi-people", title: "Sociabilidad", text: "Interacción conversacional y relacional en espacios sociales y gastronómicos." },
+					{ icon: "bi-calendar-event", title: "Fiestas y patrimonio", text: "Celebraciones tradicionales con identidad territorial y orden público." }
+				],
+				presentacion: "España representa un caso europeo occidental de monarquía parlamentaria con una institucionalidad jurídica altamente consolidada y una práctica protocolaria de gran tradición.\n\nEn la investigación, España funciona como referente para observar cómo conviven la formalidad del Estado, la simbolización monárquica y una sociabilidad cotidiana más expresiva.\n\nSu relevancia comparativa radica en que permite contrastar una cultura de fuerte regulación institucional con estilos sociales más conversacionales, útiles para entender matices entre formalidad pública y cercanía interpersonal.",
+				mapa: "España se ubica en el suroeste de Europa, en la península ibérica, con doble proyección atlántica y mediterránea.\n\nSu ubicación histórica la ha convertido en espacio de conexión entre Europa continental, la cuenca mediterránea y América Latina, lo que influye en su perfil diplomático y cultural.\n\nDesde el enfoque del trabajo, su localización ayuda a explicar una identidad plural, abierta y con alta capacidad de articulación internacional.",
+				estadoGobierno: "La forma política del Estado es la monarquía parlamentaria. La Corona simboliza la unidad y permanencia del Estado y ostenta su más alta representación internacional.\n\nEn la etapa analizada del documento, la jefatura del Estado corresponde al Rey Felipe VI, mientras la conducción del Gobierno recae en el Presidente Pedro Sánchez y su Consejo de Ministros.\n\nEn términos comparativos, España muestra una clara distinción entre función simbólica de la jefatura del Estado y dirección política del poder ejecutivo.",
+				simbolos: "Los símbolos estatales destacados son la bandera rojigualda, el escudo de armas del Reino de España y el himno nacional Marcha Real.\n\nEstos símbolos expresan continuidad histórica, legitimidad institucional y representación de la soberanía estatal en actos públicos y diplomáticos.\n\nLa investigación subraya que su uso protocolario sigue una gramática jurídica e institucional más que confesional.",
+				ceremonial: "España presenta un ceremonial de alta densidad normativa, con precedencias definidas entre Casa Real, Gobierno, Cortes Generales, altas magistraturas y cuerpo diplomático.\n\nLa práctica protocolaria incluye reglas precisas para cartas credenciales, recepción de jefes de misión, tratamientos y orden de aparición en actos oficiales.\n\nComo resultado, el país sirve de modelo para estudiar protocolo constitucional moderno, donde la forma representa jerarquía y estabilidad del Estado.",
+				idioma: "El castellano es la lengua oficial del Estado y convive con lenguas cooficiales en varias comunidades autónomas, lo que evidencia pluralidad interna.\n\nEn interacción social, el estilo comunicativo tiende a ser más expresivo, con mayor ritmo conversacional y valoración positiva de la conversación extensa.\n\nEn ámbitos formales, sin embargo, se mantienen tratamientos, títulos y fórmulas de respeto institucional claramente diferenciadas.",
+				costumbres: "La vida social española gira con frecuencia alrededor de comidas compartidas, tapas y sobremesa, con horarios relativamente tardíos para almuerzo y cena.\n\nLa dimensión relacional del tiempo social es clave: conversar durante la comida forma parte de la cortesía y del vínculo, no de una falta de eficiencia.\n\nEn clave comparativa, España traduce el respeto social más por cercanía comunicativa y convivencia que por distancia ritual.",
+				etiqueta: "En contextos profesionales prevalece el apretón de manos; en contextos informales es habitual el saludo con dos besos, según cercanía y entorno.\n\nLa etiqueta admite flexibilidad, pero espera cortesía verbal, escucha activa, buena gestión conversacional y adecuación al contexto del acto.\n\nEn entorno internacional, un error frecuente es interpretar el estilo social cercano como ausencia de formalidad institucional.",
+				peculiaridades: "España mantiene una fuerte cultura de fiestas tradicionales con alta participación comunitaria y marcos reglados por autoridades locales.\n\nEstas celebraciones reflejan patrimonio, identidad territorial y uso ritual del espacio público, combinando tradición con normas de seguridad y orden.\n\nLa peculiaridad española no es solo festiva: también muestra cómo una cultura expresiva puede coexistir con una arquitectura protocolaria estricta.",
+				riesgo: "Confundir cercanía social con baja formalidad institucional."
+			},
+			arabia: {
+				nombre: "Arabia Saudita",
+				capital: "Riad",
+				region: "Península arábiga / mundo islámico",
+				colorClass: "dot-sa",
+				visual: {
+					bandera: "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Saudi_Arabia.svg",
+					escudo: "https://commons.wikimedia.org/wiki/Special:FilePath/Emblem_of_Saudi_Arabia.svg",
+					mapa: "https://commons.wikimedia.org/wiki/Special:FilePath/Saudi_Arabia_%28orthographic_projection%29.svg",
+					himno: "Aash Al Maleek",
+					himnoAudio: "https://nationalanthems.info/sa.mp3",
+					capitalImagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+					jefaturaImagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Salman_of_Saudi_Arabia_-_2020_%2849563590728%29_%28cropped%29.jpg/330px-Salman_of_Saudi_Arabia_-_2020_%2849563590728%29_%28cropped%29.jpg",
+					jefatura: "Rey Salman bin Abdulaziz",
+					sistema: "Monarquía",
+					capitalVisual: "Riad"
+				},
+				themes: [
+					{ icon: "bi-gem", title: "Legitimidad simbólica", text: "Convergencia entre autoridad monárquica, tradición y marco religioso." },
+					{ icon: "bi-cup-hot", title: "Hospitalidad", text: "Café árabe, dátiles y recepción como códigos de reconocimiento social." },
+					{ icon: "bi-moon-stars", title: "Ritmo cultural", text: "Calendario religioso con impacto directo en tiempos sociales y públicos." }
+				],
+				presentacion: "Arabia Saudita se analiza como monarquía de base dinástica con una relación estrecha entre legitimidad política, orden público y centralidad del islam.\n\nEn la investigación, este caso es clave para comprender cómo ceremonial, autoridad y sensibilidad religiosa se articulan en la vida institucional.\n\nSu comparación con España y Japón permite evidenciar que la formalidad estatal puede estar definida no solo por derecho público, sino también por densidad simbólica y normativa religiosa.",
+				mapa: "El país se ubica en el centro de la península arábiga y ocupa una posición geopolítica de alto impacto por territorio, energía y liderazgo regional.\n\nAdemás, alberga La Meca y Medina, lo que añade una dimensión espiritual singular a su centralidad internacional.\n\nLa geografía, junto con la religiosidad pública, condiciona ritmos sociales, usos ceremoniales y expectativas de conducta en espacios oficiales.",
+				estadoGobierno: "Arabia Saudita se rige por una monarquía, conforme a su Ley Básica de Gobierno.\n\nEn el periodo estudiado, el Rey Salman bin Abdulaziz Al Saud representa la jefatura central del Estado, mientras Mohammed bin Salman ejerce como príncipe heredero y primer ministro.\n\nComparativamente, el modelo saudí proyecta una centralidad monárquica más directa que en los esquemas constitucionales europeo y japonés.",
+				simbolos: "Los símbolos nacionales tienen fuerte carga política y religiosa: bandera verde con la shahada y espada, emblema de palmera sobre dos espadas y el himno Aash Al Maleek.\n\nLa bandera no se trata como objeto decorativo ordinario por el carácter sagrado de su inscripción, lo que implica reglas reforzadas de respeto.\n\nEn protocolo internacional, esta dimensión exige sensibilidad específica para evitar usos inadecuados de iconografía oficial.",
+				ceremonial: "El ceremonial saudí expresa jerarquía, continuidad y legitimidad de la monarquía, con alta deferencia hacia la autoridad y al entorno de representación regia.\n\nNo solo importa el cargo formal; también pesa la proximidad al centro de legitimidad política y simbólica.\n\nLa forma de recibir, saludar, ubicar y tratar autoridades comunica orden estatal y respeto cultural en un grado especialmente visible.",
+				idioma: "El árabe es lengua oficial y vehículo de tradición religiosa, histórica y social.\n\nExpresiones de saludo como Salam Alaykum no se reducen a fórmula de cortesía: también comunican reconocimiento cultural y pertenencia a un horizonte simbólico compartido.\n\nLa investigación remarca que el lenguaje en este contexto incorpora dimensión ética y religiosa, con implicaciones directas para trato diplomático.",
+				costumbres: "La hospitalidad constituye eje central de la cultura social, con prácticas como café árabe, dátiles, té y recepción en espacios de convivencia como el majlis.\n\nEl calendario religioso, especialmente durante Ramadán, reorganiza tiempos comunitarios, horarios de interacción y dinámicas familiares.\n\nPara actores internacionales, el ajuste a ritmos locales y al decoro esperado es una condición de respeto efectivo.",
+				etiqueta: "En trato formal se espera saludo respetuoso y comportamiento prudente, incluyendo cuidado en contacto interpersonal, vestimenta y lenguaje corporal.\n\nEl documento destaca que la etiqueta saudí demanda mayor atención contextual para evitar familiaridades impropias o lecturas etnocéntricas.\n\nLa cortesía se expresa como deferencia, modestia y adecuación a normas sociales con alta sensibilidad pública.",
+				peculiaridades: "Entre las peculiaridades relevantes se encuentran la especial sacralidad de símbolos nacionales, la centralidad del calendario religioso y la cultura de hospitalidad como valor estructural.\n\nLo que puede parecer detalle anecdótico, en realidad protege orden simbólico, prestigio social y reconocimiento mutuo.\n\nPor ello, la investigación propone leer estas normas no como exotismo, sino como arquitectura cultural de pertenencia y autoridad.",
+				riesgo: "No calibrar sensibilidad religiosa, normas de género o nivel de formalidad esperado."
+			},
+			japon: {
+				nombre: "Japón",
+				capital: "Tokio",
+				region: "Asia oriental",
+				colorClass: "dot-jp",
+				visual: {
+					bandera: "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Japan.svg",
+					escudo: "https://commons.wikimedia.org/wiki/Special:FilePath/Imperial_Seal_of_Japan.svg",
+					mapa: "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_on_the_globe_%28Japan_centered%29.svg",
+					himno: "Kimigayo",
+					himnoAudio: "https://nationalanthems.info/jp.mp3",
+					capitalImagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Skyscrapers_of_Shinjuku_2009_January.jpg/330px-Skyscrapers_of_Shinjuku_2009_January.jpg",
+					jefaturaImagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Emperor_Naruhito_20250611_%2854582524056%2C_cropped%29.jpg/330px-Emperor_Naruhito_20250611_%2854582524056%2C_cropped%29.jpg",
+					jefatura: "Emperador del Japón",
+					sistema: "Monarquía constitucional",
+					capitalVisual: "Tokio"
+				},
+				themes: [
+					{ icon: "bi-check2-square", title: "Orden social", text: "Alta valoración de precisión, puntualidad y no invasión del espacio ajeno." },
+					{ icon: "bi-person-standing", title: "Etiqueta gestual", text: "Inclinación, discreción y control de la forma en la interacción." },
+					{ icon: "bi-stars", title: "Ritualidad cultural", text: "Continuidad de festivales y prácticas colectivas con fuerte cohesión simbólica." }
+				],
+				presentacion: "Japón se estudia como monarquía constitucional donde la modernidad institucional convive con una continuidad ritual de alto valor simbólico.\n\nEl Emperador cumple una función representativa del Estado y de la unidad del pueblo, mientras el gobierno efectivo recae en el Gabinete.\n\nEn la comparación, Japón aporta un modelo particularmente útil para analizar cómo la formalidad puede expresarse por sobriedad, precisión y control del gesto.",
+				mapa: "Japón es un archipiélago del Asia oriental en el océano Pacífico, con condición insular que ha favorecido cohesión cultural e institucional.\n\nSu geografía ha influido en formas de organización territorial, prevención, disciplina social y alta coordinación comunitaria.\n\nEstos factores se reflejan tanto en la vida cotidiana como en la ritualidad de representación pública.",
+				estadoGobierno: "La Constitución japonesa define al Emperador como símbolo del Estado, sin funciones directas de gobierno.\n\nLa soberanía reside en el pueblo y la responsabilidad política corresponde al Gabinete; en el documento se consigna como jefatura de gobierno a la Primera Ministra Sanae Takaichi.\n\nComparativamente, Japón evidencia una separación nítida entre simbolización estatal y conducción ejecutiva, con fuerte solemnidad ceremonial.",
+				simbolos: "Los símbolos principales son la bandera Hinomaru y el himno Kimigayo, formalizados por ley en 1999.\n\nA diferencia de modelos occidentales, no se utiliza un escudo nacional clásico; el sello imperial del crisantemo funciona como emblema de reconocimiento estatal.\n\nLa estética simbólica japonesa privilegia minimalismo, continuidad y contención expresiva.",
+				ceremonial: "El ceremonial japonés es riguroso, aunque menos ostentoso visualmente que otros sistemas; su fuerza está en la precisión de forma, tiempos y ubicación de participantes.\n\nRituales de la Casa Imperial, como la presentación de credenciales, muestran una solemnidad cuidadosamente codificada.\n\nEn términos interculturales, el detalle formal del acto es interpretado como respeto sustantivo, no accesorio.",
+				idioma: "El japonés integra una estructura de cortesía contextual que exige calibrar jerarquía, distancia social y situación comunicativa.\n\nEl documento enfatiza que silencio, tono, pausa e implicaturas no verbales son parte de la comunicación efectiva y respetuosa.\n\nPor ello, comprender Japón implica leer tanto lo dicho como la forma en que se dice y el espacio social donde ocurre.",
+				costumbres: "La convivencia cotidiana se orienta por el principio de no incomodar al otro y proteger la armonía del espacio común.\n\nPrácticas como hacer fila con disciplina, hablar en voz baja en transporte y respetar reglas del entorno expresan una ética social compartida.\n\nEsta cultura del autocontrol no indica frialdad, sino una forma de consideración social altamente valorada.",
+				etiqueta: "La inclinación es el saludo base en numerosos contextos, con menor contacto físico que en culturas occidentales.\n\nTambién se observa la retirada de zapatos en espacios determinados y un cuidado especial por limpieza del gesto, discreción y oportunidad del silencio.\n\nEl error más común para visitantes es subestimar la importancia de la forma ritual en interacciones aparentemente simples.",
+				peculiaridades: "Los matsuri y festivales tradicionales mantienen gran vigencia como expresiones de comunidad, calendario ritual e identidad cultural.\n\nJunto a ello, normas cotidianas sobre uso del espacio público operan con fuerza casi obligatoria en la vida urbana.\n\nLa investigación concluye que estas peculiaridades sostienen cohesión social y continuidad cultural, más que simple color local.",
+				riesgo: "Subestimar la precisión formal del gesto y el valor social de la discreción."
+			}
+		};
+
+		const similaritiesByPair = {
+			"arabia-espana": [
+				"Ambos países mantienen una fuerte visibilidad de la autoridad en ceremonias oficiales.",
+				"La dimensión simbólica del Estado ocupa un lugar central en actos públicos.",
+				"El trato respetuoso y las fórmulas de cortesía son esenciales en contextos institucionales."
+			],
+			"espana-japon": [
+				"Ambos combinan monarquía con un marco constitucional contemporáneo.",
+				"La jefatura del Estado posee alta relevancia simbólica en protocolo.",
+				"Existe una cultura de formalidad en actos oficiales, aunque con estilos expresivos distintos."
+			],
+			"arabia-japon": [
+				"En ambos contextos la forma del respeto es tan importante como el contenido del mensaje.",
+				"Las normas sociales no escritas influyen fuertemente en la interacción internacional.",
+				"El visitante debe adaptarse al contexto local para evitar errores de interpretación."
+			]
+		};
+
+		const differencesByPair = {
+			"arabia-espana": [
+				"España tiende a mayor cercanía conversacional; Arabia Saudita a mayor prudencia y decoro normativo.",
+				"La simbología saudí está más atravesada por lo religioso que la simbología estatal española.",
+				"Las expectativas sobre vestimenta y contacto interpersonal suelen ser más estrictas en Arabia Saudita."
+			],
+			"espana-japon": [
+				"España privilegia la expresividad social; Japón prioriza contención y lectura contextual.",
+				"La etiqueta japonesa es menos táctil y más ritualizada que la española.",
+				"El manejo del silencio y del espacio social tiene mayor peso en Japón."
+			],
+			"arabia-japon": [
+				"Arabia Saudita articula protocolo con centralidad religiosa; Japón con ritualidad cívica y formal.",
+				"La hospitalidad saudí es más visible en la interacción social; Japón enfatiza no incomodar en el espacio público.",
+				"Ambos son formales, pero difieren en códigos de saludo, ritmo social y visibilidad del contacto interpersonal."
+			]
+		};
+
+		const deepComparativeByPair = {
+			"arabia-espana": {
+				title: "Lectura avanzada: España y Arabia Saudita",
+				byCriterion: {
+					autoridad: "La comparación revela dos gramáticas de legitimidad pública diferentes. España organiza su autoridad mediante una arquitectura constitucional donde la Corona simboliza continuidad y el Gobierno ejerce la conducción política; Arabia Saudita integra de forma más directa legitimidad monárquica, dinástica y marco religioso. Esta diferencia no es solo institucional: modifica el significado del trato protocolario y la densidad simbólica de cada acto oficial.",
+					ceremonial: "En ambos casos existe formalidad, pero su estilo diverge. En España, la precedencia se expresa con alta reglamentación jurídico-institucional y distribución visible de jerarquías estatales. En Arabia Saudita, la precedencia se asocia además a deferencia regia, decoro y sensibilidad al entorno cultural-religioso. El mismo gesto puede ser neutro en España y delicado en Arabia Saudita, especialmente en ubicación, tratamientos y ritmos de interacción.",
+					sociabilidad: "España tiende a una sociabilidad más conversacional y cercana, con alta valoración de la interacción prolongada en torno a la mesa. Arabia Saudita también privilegia el vínculo social, pero desde códigos de hospitalidad más normativamente sensibles, donde cortesía, modestia y adecuación contextual son claves. La convergencia está en el valor del respeto; la divergencia está en cómo se materializa ese respeto.",
+					etiqueta: "Desde el punto de vista operativo, España admite mayor flexibilidad gestual en ciertos contextos sociales, mientras Arabia Saudita demanda calibración más cuidadosa en contacto interpersonal, vestimenta y protocolos de saludo. El análisis sugiere que la eficacia intercultural depende de distinguir entre cercanía social legítima y familiaridad impropia. No ajustar esta frontera es el principal riesgo para actores internacionales.",
+					implicacion: "Para administración pública y diplomacia, esta dupla exige preparación previa de agenda simbólica: orden de precedencia, tratamiento de símbolos nacionales, protocolo de recepción y sensibilidad religiosa. La recomendación aplicada es diseñar interacciones con un enfoque de respeto preventivo, priorizando la lectura del contexto sobre automatismos culturales propios."
+				},
+				closing: "Conclusión aplicada: España y Arabia Saudita comparten alta valoración de la autoridad y la cortesía, pero difieren en la fuente cultural que legitima la forma pública del respeto. La competencia intercultural consiste en reconocer esa diferencia antes de actuar."
+			},
+			"espana-japon": {
+				title: "Lectura avanzada: España y Japón",
+				byCriterion: {
+					autoridad: "Ambos países presentan monarquía en marcos constitucionales, con jefatura del Estado de fuerte peso simbólico y gobierno políticamente responsable. Sin embargo, el modo de representar esa arquitectura difiere: España tiende a mayor visibilidad pública de la representación institucional, mientras Japón privilegia una solemnidad más contenida y altamente codificada.",
+					ceremonial: "El ceremonial español es claro, jerárquico y normativamente denso en clave estatal. El japonés también es estricto, aunque su fuerza no está en la exhibición sino en la precisión del detalle: tiempo, posición, secuencia y economía del gesto. Desde una mirada comparada, ambos sistemas castigan el error de forma, pero por expectativas expresivas distintas.",
+					sociabilidad: "España enfatiza interacción verbal fluida y proximidad relacional; Japón prioriza armonía del entorno, autocontrol y no-invasión del espacio común. Esta diferencia altera la interpretación del silencio, la distancia interpersonal y la gestión del tiempo social. Lo que en España puede leerse como cordialidad espontánea, en Japón puede requerir mayor graduación formal.",
+					etiqueta: "En etiqueta, la distancia más visible está en el contacto físico y la ritualización del saludo. España mantiene prácticas más táctiles en lo social; Japón privilegia inclinación, discreción y control contextual del comportamiento. Para evitar fricciones, la pauta práctica es reducir improvisación gestual y observar primero el marco de interacción antes de actuar.",
+					implicacion: "En cooperación internacional, esta pareja exige habilidades de traducción cultural fina: adaptar estilo comunicativo, ajustar ritmo de intervención y reconocer el valor protocolario del silencio y de la forma. Una buena práctica institucional es preparar briefings de comportamiento por evento, no solo por país, para alinear expectativas de todas las delegaciones."
+				},
+				closing: "Conclusión aplicada: España y Japón comparten formalidad estatal, pero difieren en la forma social de expresar respeto. El éxito intercultural depende de armonizar expresividad y contención según contexto."
+			},
+			"arabia-japon": {
+				title: "Lectura avanzada: Arabia Saudita y Japón",
+				byCriterion: {
+					autoridad: "Los dos países sostienen marcos de autoridad con fuerte densidad simbólica, pero desde fundamentos distintos: Arabia Saudita articula poder político con centralidad religiosa y dinástica; Japón articula simbolismo imperial con constitucionalismo moderno y gobierno responsable. Esta diferencia influye en la semántica de los actos públicos y en la lectura internacional de la legitimidad.",
+					ceremonial: "Arabia Saudita y Japón comparten alta exigencia de forma, precedencia y respeto, aunque con estilos distintos. Arabia Saudita proyecta deferencia más visible hacia autoridad regia y sensibilidad normativa religiosa; Japón despliega una ritualidad sobria basada en precisión, secuencia y control del gesto. Ambos demandan preparación protocolaria minuciosa.",
+					sociabilidad: "La cultura saudí expresa hospitalidad de manera abierta y relacional, mientras la japonesa enfatiza armonía pública mediante discreción y no perturbación del entorno. No existe contradicción entre ambas: son traducciones diferentes del respeto social. Para visitantes y funcionarios, el desafío es comprender que acogida y reserva pueden ser igualmente formas de cortesía.",
+					etiqueta: "En etiqueta cotidiana y oficial, los márgenes de error se ubican en saludo, vestimenta, uso del espacio y lectura de señales contextuales. En Arabia Saudita, la prudencia respecto a normas culturales y religiosas es esencial. En Japón, la precisión conductual en espacios compartidos y la economía gestual son determinantes. Aplicar un único repertorio intercultural produce fricciones en ambos escenarios.",
+					implicacion: "Para la administración pública, esta dupla exige protocolos de actuación altamente contextualizados: guías de interacción por evento, control de símbolos, capacitación previa de delegaciones y diseño de mensajes con sensibilidad cultural. La principal lección es pasar de una diplomacia reactiva a una diplomacia preventivamente intercultural."
+				},
+				closing: "Conclusión aplicada: Arabia Saudita y Japón comparten rigor formal, pero sus códigos de legitimidad y sociabilidad no son intercambiables. La adaptación contextual es una competencia estratégica, no opcional."
+			}
+		};
+
+		const criterionLabels = {
+			autoridad: "Modelo de autoridad y legitimidad",
+			ceremonial: "Ceremonial y precedencia",
+			sociabilidad: "Costumbres y cultura social",
+			etiqueta: "Etiqueta e interacción",
+			implicacion: "Implicaciones para protocolo público"
+		};
+
+		const homeView = document.getElementById("homeView");
+		const individualView = document.getElementById("individualView");
+		const comparisonView = document.getElementById("comparisonView");
+		const countryOutput = document.getElementById("countryOutput");
+		const comparisonOutput = document.getElementById("comparisonOutput");
+
+		function showView(viewName) {
+			homeView.classList.add("hidden-view");
+			individualView.classList.add("hidden-view");
+			comparisonView.classList.add("hidden-view");
+
+			if (viewName === "home") homeView.classList.remove("hidden-view");
+			if (viewName === "individual") individualView.classList.remove("hidden-view");
+			if (viewName === "comparison") comparisonView.classList.remove("hidden-view");
+
+			window.scrollTo({ top: 0, behavior: "smooth" });
+		}
+
+		function renderCountry(countryKey) {
+			const c = countries[countryKey];
+			const themeCards = (c.themes || []).map(t => `
+				<div class="col-md-4">
+					<div class="theme-card h-100">
+						<h6><i class="bi ${t.icon}"></i>${t.title}</h6>
+						<p>${t.text}</p>
+					</div>
+				</div>
+			`).join("");
+
+			countryOutput.innerHTML = `
+				<div class="col-12">
+					<article class="result-card p-4">
+						<div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+							<span class="country-chip"><span class="country-dot ${c.colorClass}"></span>${c.nombre}</span>
+							<span class="metric-pill">Capital: ${c.capital}</span>
+							<span class="metric-pill">Región: ${c.region}</span>
+						</div>
+						<div class="row g-4">
+							<div class="col-12">
+								<h3 class="section-title">Identidad visual y ubicación</h3>
+								<div class="visual-row mb-3">
+									<div class="visual-col">
+										<div class="visual-card h-100">
+											<img class="country-asset" src="${c.visual.bandera}" alt="Bandera oficial de ${c.nombre}">
+											<div class="visual-caption">
+												<strong>Bandera oficial</strong>
+											</div>
+										</div>
+									</div>
+									<div class="visual-col">
+										<div class="visual-card h-100">
+											<img class="country-asset" src="${c.visual.escudo}" alt="Escudo o emblema nacional de ${c.nombre}">
+											<div class="visual-caption">
+												<strong>Escudo o emblema nacional</strong>
+											</div>
+										</div>
+									</div>
+									<div class="visual-col">
+										<div class="visual-card h-100">
+											<img class="country-asset" src="${c.visual.mapa}" alt="Ubicación geográfica de ${c.nombre}">
+											<div class="visual-caption">
+												<strong>Ubicación en el mapa</strong>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="icon-grid mb-2">
+									<button type="button" class="icon-stat icon-stat-btn media-trigger" data-media-type="image" data-media-src="${c.visual.capitalImagen}" data-media-title="Capital de ${c.nombre}" data-media-caption="Vista representativa de ${c.visual.capitalVisual}.">
+										<h5>Capital</h5>
+										<p>${c.visual.capitalVisual}</p>
+										<span class="click-hint"><i class="bi bi-hand-index-thumb"></i>Haz clic para ver</span>
+									</button>
+									<div class="icon-stat">
+										<h5>Sistema político</h5>
+										<p>${c.visual.sistema}</p>
+									</div>
+									<button type="button" class="icon-stat icon-stat-btn media-trigger" data-media-type="image" data-media-src="${c.visual.jefaturaImagen}" data-media-title="Jefatura del Estado de ${c.nombre}" data-media-caption="Figura de la jefatura del Estado: ${c.visual.jefatura}.">
+										<h5>Jefatura del Estado</h5>
+										<p>${c.visual.jefatura}</p>
+										<span class="click-hint"><i class="bi bi-hand-index-thumb"></i>Haz clic para ver</span>
+									</button>
+									<button type="button" class="icon-stat icon-stat-btn media-trigger" data-media-type="audio" data-media-src="${c.visual.himnoAudio}" data-media-title="Himno nacional de ${c.nombre}" data-media-caption="Reproductor del himno nacional: ${c.visual.himno}.">
+										<h5>Himno nacional</h5>
+										<p>${c.visual.himno}</p>
+										<span class="click-hint"><i class="bi bi-play-circle"></i>Haz clic para escuchar</span>
+									</button>
+								</div>
+
+								<h3 class="section-title mt-3">Galería temática del país</h3>
+								<div class="row g-3 mb-1">
+									${themeCards}
+								</div>
+							</div>
+
+							<div class="col-lg-6">
+								<h3 class="section-title">Presentación del país</h3>
+								${toParagraphs(c.presentacion)}
+
+								<h3 class="section-title">Situación en el mapa</h3>
+								<div class="map-grid mb-3">
+									<div class="map-box">
+										<strong>Ubicación estratégica</strong>
+										<div class="mb-0 mt-2 soft-text">${toParagraphs(c.mapa)}</div>
+									</div>
+									<div class="map-box">
+										<strong>Lectura geopolítica</strong>
+										<p class="mb-0 mt-2 soft-text">La posición geográfica condiciona ceremonial, vínculos internacionales y sensibilidad cultural.</p>
+									</div>
+								</div>
+
+								<h3 class="section-title">Forma de Estado y figuras de gobierno</h3>
+								${toParagraphs(c.estadoGobierno)}
+
+								<h3 class="section-title">Símbolos del Estado</h3>
+								${toParagraphs(c.simbolos)}
+							</div>
+
+							<div class="col-lg-6">
+								<h3 class="section-title">Ceremonial y precedencia</h3>
+								${toParagraphs(c.ceremonial)}
+
+								<h3 class="section-title">Idioma y características culturales</h3>
+								${toParagraphs(c.idioma)}
+
+								<h3 class="section-title">Costumbres, hábitos y cultura social</h3>
+								${toParagraphs(c.costumbres)}
+
+								<h3 class="section-title">Etiqueta</h3>
+								${toParagraphs(c.etiqueta)}
+
+								<h3 class="section-title">Peculiaridades culturales relevantes</h3>
+								${toParagraphs(c.peculiaridades)}
+
+								<div class="callout warn mt-3">
+									<strong>Riesgo intercultural frecuente:</strong>
+									<p class="mb-0 mt-1">${c.riesgo}</p>
+								</div>
+							</div>
+						</div>
+					</article>
+				</div>
+			`;
+
+			countryOutput.querySelectorAll("img.country-asset").forEach(img => {
+				img.addEventListener("error", () => {
+					if (img.dataset.fallbackApplied === "1") return;
+					img.dataset.fallbackApplied = "1";
+					const fallback = document.createElement("div");
+					fallback.className = "img-fallback";
+					fallback.textContent = "Imagen no disponible";
+					img.replaceWith(fallback);
+				});
+			});
+
+			countryOutput.querySelectorAll(".media-trigger").forEach(btn => {
+				btn.addEventListener("click", () => {
+					openMediaModal(
+						btn.getAttribute("data-media-type"),
+						btn.getAttribute("data-media-src"),
+						btn.getAttribute("data-media-title"),
+						btn.getAttribute("data-media-caption")
+					);
+				});
+			});
+		}
+
+		function openMediaModal(type, src, title, caption) {
+			const modalElement = document.getElementById("mediaModal");
+			const modalTitle = document.getElementById("mediaModalLabel");
+			const modalBody = document.getElementById("mediaModalBody");
+			modalTitle.textContent = title || "Detalle";
+			if (type === "audio") {
+				modalBody.innerHTML = `
+					<p class="soft-text mb-2">${caption || "Reproducción de audio"}</p>
+					<audio class="w-100" controls preload="none" src="${src}"></audio>
+				`;
+			} else {
+				modalBody.innerHTML = `
+					<img class="modal-media" src="${src}" alt="${title || "Imagen"}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'img-fallback',textContent:'Imagen no disponible'}));">
+					<p class="soft-text mb-0 mt-2">${caption || ""}</p>
+				`;
+			}
+			const modal = bootstrap.Modal.getOrCreateInstance(modalElement);
+			modal.show();
+		}
+
+		function pairKey(a, b) {
+			return [a, b].sort().join("-");
+		}
+
+		function renderComparison(aKey, bKey) {
+			if (aKey === bKey) {
+				comparisonOutput.innerHTML = `
+					<div class="callout warn">
+						<strong>Selección inválida</strong>
+						<p class="mb-0 mt-1">Elige dos países diferentes para comparar.</p>
+					</div>
+				`;
+				return;
+			}
+
+			const a = countries[aKey];
+			const b = countries[bKey];
+			const pKey = pairKey(aKey, bKey);
+			const similarities = similaritiesByPair[pKey] || [];
+			const differences = differencesByPair[pKey] || [];
+			const deepAnalysis = deepComparativeByPair[pKey];
+			const deepAnalysisBlocks = deepAnalysis
+				? Object.keys(deepAnalysis.byCriterion)
+					.map(key => `
+						<div class="col-lg-6">
+							<div class="callout h-100">
+								<h4 class="h6 mb-2">${criterionLabels[key] || key}</h4>
+								${toParagraphs(deepAnalysis.byCriterion[key])}
+							</div>
+						</div>
+					`)
+					.join("")
+				: "";
+
+			comparisonOutput.innerHTML = `
+				<article class="result-card p-3 p-md-4 mb-4">
+					<div class="d-flex flex-wrap gap-2 mb-3">
+						<span class="country-chip"><span class="country-dot ${a.colorClass}"></span>${a.nombre}</span>
+						<span class="country-chip"><span class="country-dot ${b.colorClass}"></span>${b.nombre}</span>
+					</div>
+
+					<div class="table-responsive">
+						<table class="table align-middle">
+							<thead>
+								<tr>
+									<th>Criterio</th>
+									<th>${a.nombre}</th>
+									<th>${b.nombre}</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<th>Presentación del país</th>
+									<td>${a.presentacion}</td>
+									<td>${b.presentacion}</td>
+								</tr>
+								<tr>
+									<th>Situación en el mapa</th>
+									<td>${a.mapa}</td>
+									<td>${b.mapa}</td>
+								</tr>
+								<tr>
+									<th>Forma de Estado y gobierno</th>
+									<td>${a.estadoGobierno}</td>
+									<td>${b.estadoGobierno}</td>
+								</tr>
+								<tr>
+									<th>Símbolos del Estado</th>
+									<td>${a.simbolos}</td>
+									<td>${b.simbolos}</td>
+								</tr>
+								<tr>
+									<th>Ceremonial y precedencia</th>
+									<td>${a.ceremonial}</td>
+									<td>${b.ceremonial}</td>
+								</tr>
+								<tr>
+									<th>Idioma y cultura</th>
+									<td>${a.idioma}</td>
+									<td>${b.idioma}</td>
+								</tr>
+								<tr>
+									<th>Costumbres y hábitos sociales</th>
+									<td>${a.costumbres}</td>
+									<td>${b.costumbres}</td>
+								</tr>
+								<tr>
+									<th>Etiqueta</th>
+									<td>${a.etiqueta}</td>
+									<td>${b.etiqueta}</td>
+								</tr>
+								<tr>
+									<th>Peculiaridades culturales</th>
+									<td>${a.peculiaridades}</td>
+									<td>${b.peculiaridades}</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+
+					<div class="row g-3 mt-1">
+						<div class="col-lg-6">
+							<div class="callout ok h-100">
+								<h3 class="h6 mb-2">Similitudes clave</h3>
+								<ul class="mb-0">
+									${similarities.map(item => `<li>${item}</li>`).join("")}
+								</ul>
+							</div>
+						</div>
+						<div class="col-lg-6">
+							<div class="callout warn h-100">
+								<h3 class="h6 mb-2">Diferencias clave</h3>
+								<ul class="mb-0">
+									${differences.map(item => `<li>${item}</li>`).join("")}
+								</ul>
+							</div>
+						</div>
+					</div>
+
+					<div class="result-card p-3 p-md-4 mt-4">
+						<h3 class="h5 mb-3">Análisis comparativo profundo</h3>
+						<p class="soft-text mb-3">Desarrollo analítico por criterio con enfoque aplicado a administración pública y protocolo internacional.</p>
+						<div class="row g-3">
+							${deepAnalysisBlocks}
+						</div>
+						<div class="callout ok mt-3">
+							<h4 class="h6 mb-2">Síntesis académica del par</h4>
+							${toParagraphs(deepAnalysis ? deepAnalysis.closing : "No hay síntesis disponible para este par.")}
+						</div>
+					</div>
+				</article>
+			`;
+		}
+
+		// === Modal de carga ===
+		const loadingModalEl = document.getElementById("loadingModal");
+		const loadingModalBS = new bootstrap.Modal(loadingModalEl);
+
+		function runWithLoader(config, callback) {
+			// config: { title, subtitle, steps[], duration (ms) }
+			const duration = config.duration || 2200;
+			const steps = config.steps || [];
+
+			document.getElementById("loadingModalLabel").textContent = config.title || "Procesando…";
+			document.getElementById("loadingSubtitle").textContent = config.subtitle || "";
+
+			const stepsEl = document.getElementById("loadingSteps");
+			stepsEl.innerHTML = steps.map(s => `<li>${s}</li>`).join("");
+
+			const bar = document.getElementById("loadingBar");
+			bar.style.transition = "none";
+			bar.style.width = "0%";
+
+			loadingModalBS.show();
+
+			// Arrange step timings
+			const stepItems = stepsEl.querySelectorAll("li");
+			stepItems.forEach((li, i) => {
+				const delay = Math.round((duration / (steps.length + 1)) * (i + 1));
+				setTimeout(() => li.classList.add("step-visible"), delay);
+			});
+
+			// Start progress bar after a brief paint frame
+			requestAnimationFrame(() => {
+				requestAnimationFrame(() => {
+					bar.style.transition = `width ${duration}ms linear`;
+					bar.style.width = "100%";
+				});
+			});
+
+			setTimeout(() => {
+				loadingModalBS.hide();
+				loadingModalEl.addEventListener("hidden.bs.modal", function once() {
+					loadingModalEl.removeEventListener("hidden.bs.modal", once);
+					callback();
+				});
+			}, duration);
+		}
+
+		document.getElementById("goIndividual").addEventListener("click", () => {
+			runWithLoader({
+				title: "Cargando vista individual",
+				subtitle: "Preparando fichas por país…",
+				steps: [
+					"Identificando fuentes institucionales…",
+					"Compilando datos de ceremonial y protocolo…",
+					"Organizando criterios comparativos…",
+					"Generando vista académica…"
+				],
+				duration: 2400
+			}, () => showView("individual"));
+		});
+
+		document.getElementById("goCompare").addEventListener("click", () => {
+			runWithLoader({
+				title: "Cargando vista comparativa",
+				subtitle: "Preparando matriz de análisis…",
+				steps: [
+					"Cargando perfiles culturales…",
+					"Estableciendo criterios de contraste…",
+					"Configurando interfaz de comparación…",
+					"Listo para seleccionar países…"
+				],
+				duration: 2400
+			}, () => showView("comparison"));
+		});
+
+		document.querySelectorAll("[data-action='home']").forEach(btn => {
+			btn.addEventListener("click", () => showView("home"));
+		});
+
+		document.querySelectorAll("[data-action='individual']").forEach(btn => {
+			btn.addEventListener("click", () => showView("individual"));
+		});
+
+		document.querySelectorAll("[data-action='compare']").forEach(btn => {
+			btn.addEventListener("click", () => showView("comparison"));
+		});
+
+		document.getElementById("renderCountry").addEventListener("click", () => {
+			const key = document.getElementById("countrySelect").value;
+			renderCountry(key);
+		});
+
+		document.getElementById("renderComparison").addEventListener("click", () => {
+			const a = document.getElementById("compareA").value;
+			const b = document.getElementById("compareB").value;
+			runWithLoader({
+				title: "Analizando par de países",
+				subtitle: `Procesando ${countries[a].nombre} y ${countries[b].nombre}…`,
+				steps: [
+					"Recuperando perfiles institucionales…",
+					"Contrastando símbolos y ceremonial…",
+					"Identificando similitudes estructurales…",
+					"Generando análisis de diferencias…",
+					"Elaborando síntesis académica del par…"
+				],
+				duration: 3000
+			}, () => renderComparison(a, b));
+		});
+
+		document.getElementById("printPdf").addEventListener("click", () => {
+			window.print();
+		});
+
+		renderCountry("espana");
+		renderComparison("espana", "arabia");
+	</script>
+</body>
+</html>
